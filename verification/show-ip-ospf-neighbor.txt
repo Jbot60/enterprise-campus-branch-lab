@@ -1,0 +1,23 @@
+IP OSPF Neighbor
+
+DSW1:
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+1.1.1.1           1   FULL/BDR        00:00:34    10.0.0.1        GigabitEthernet1/0/1
+
+DSW2:
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+1.1.1.1           1   FULL/BDR        00:00:39    10.0.0.6        GigabitEthernet1/0/3
+
+Router1:
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+3.3.3.3           1   FULL/DR         00:00:39    10.0.0.2        GigabitEthernet0/0
+4.4.4.4           1   FULL/DR         00:00:39    10.0.0.5        GigabitEthernet0/2
+2.2.2.2           0   FULL/  -        00:00:39    10.0.1.2        Serial0/3/0
+
+Router2:
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+1.1.1.1           0   FULL/  -        00:00:37    10.0.1.1        Serial0/3/0

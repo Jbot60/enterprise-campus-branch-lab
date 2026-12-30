@@ -1,0 +1,32 @@
+IP access-lists 
+
+DSW1:
+
+Extended IP access list SALES_IN
+    10 permit tcp 192.168.10.0 0.0.0.255 host 192.168.30.10 eq www
+    20 permit udp any any eq bootps (4 match(es))
+    30 permit udp any any eq domain
+    40 deny ip 192.168.10.0 0.0.0.255 192.168.20.0 0.0.0.255
+    50 permit ip any any (1734 match(es))
+Standard IP access list 5
+    10 permit 192.168.99.0 0.0.0.255
+    20 permit 172.16.1.0 0.0.0.255
+Standard IP access list 10
+    10 permit 192.168.99.0 0.0.0.255 (2039 match(es))
+    20 deny any
+Extended IP access list 100
+    10 permit tcp 192.168.10.0 0.0.0.255 host 192.168.30.10 eq www
+
+DSW2:
+
+Extended IP access list SALES_IN
+    10 permit tcp 192.168.10.0 0.0.0.255 host 192.168.30.10 eq www
+    20 permit udp any any eq bootps (4 match(es))
+    30 permit udp any any eq domain
+    40 deny ip 192.168.10.0 0.0.0.255 192.168.20.0 0.0.0.255
+    50 permit ip any any (1751 match(es))
+Standard IP access list 5
+    10 permit 192.168.99.0 0.0.0.255
+Standard IP access list 10
+    10 permit 192.168.99.0 0.0.0.255 (1744 match(es))
+    20 deny any

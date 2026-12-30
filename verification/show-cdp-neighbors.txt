@@ -1,0 +1,53 @@
+CDP Neighbors:
+
+ASW1:
+
+Capability Codes: R - Router, T - Trans Bridge, B - Source Route Bridge
+                  S - Switch, H - Host, I - IGMP, r - Repeater, P - Phone
+Device ID    Local Intrfce   Holdtme    Capability   Platform    Port ID
+DSW1         Gig 0/1          126                    3650        Gig 1/0/2
+DSW2         Gig 0/2          126                    3650        Gig 1/0/1
+
+ASW2:
+
+Capability Codes: R - Router, T - Trans Bridge, B - Source Route Bridge
+                  S - Switch, H - Host, I - IGMP, r - Repeater, P - Phone
+Device ID    Local Intrfce   Holdtme    Capability   Platform    Port ID
+DSW2         Gig 0/2          163                    3650        Gig 1/0/2
+DSW1         Gig 0/1          163                    3650        Gig 1/0/3
+
+DSW1:
+
+Capability Codes: R - Router, T - Trans Bridge, B - Source Route Bridge
+                  S - Switch, H - Host, I - IGMP, r - Repeater, P - Phone
+Device ID    Local Intrfce   Holdtme    Capability   Platform    Port ID
+ASW2         Gig 1/0/3        140            S       2960        Gig 0/1
+R1           Gig 1/0/1        140            R       C2900       Gig 0/0
+ASW1         Gig 1/0/2        140            S       2960        Gig 0/1
+
+DSW2:
+
+Capability Codes: R - Router, T - Trans Bridge, B - Source Route Bridge
+                  S - Switch, H - Host, I - IGMP, r - Repeater, P - Phone
+Device ID    Local Intrfce   Holdtme    Capability   Platform    Port ID
+ASW2         Gig 1/0/2        179            S       2960        Gig 0/2
+R1           Gig 1/0/3        179            R       C2900       Gig 0/2
+ASW1         Gig 1/0/1        179            S       2960        Gig 0/2
+
+Router1:
+
+Capability Codes: R - Router, T - Trans Bridge, B - Source Route Bridge
+                  S - Switch, H - Host, I - IGMP, r - Repeater, P - Phone
+Device ID    Local Intrfce   Holdtme    Capability   Platform    Port ID
+DSW2         Gig 0/2          160                    3650        Gig 1/0/3
+DSW1         Gig 0/0          160                    3650        Gig 1/0/1
+ISP          Gig 0/1          160            R       C2900       Gig 0/0
+R2           Ser 0/3/0        160            R       C2900       Ser 0/3/0
+
+Router2:
+
+Capability Codes: R - Router, T - Trans Bridge, B - Source Route Bridge
+                  S - Switch, H - Host, I - IGMP, r - Repeater, P - Phone
+Device ID    Local Intrfce   Holdtme    Capability   Platform    Port ID
+Switch-B     Gig 0/0          130            S       2960        Fas 0/1
+R1           Ser 0/3/0        130            R       C2900       Ser 0/3/0
